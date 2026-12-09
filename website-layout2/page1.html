@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>What is iOS?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="website-layoutstyle.css">
+  </head>
+  <body>
+    <header>
+      <nav class="site-nav">
+        <div class="nav-header">
+          <button type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+              <svg width="28" height="28" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18"/>
+              </svg>
+          </button>
+          <p class="item" >MobileOS News</p>
+        </div>
+        <div class="nav-links" id="nav-links">  
+          <a class="item" href="index.html" aria-label="Home">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5v10a.5.5 0 0 1-.5.5h-6v-7h-5v7h-6a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            </svg>
+          </a>
+          <a class="item" href="page1.html">iOS</a>
+          <a class="item" href="page2.html">Android</a>
+          <a class="item" href="page3.html">HarmonyOS</a>
+        </div>
+        <div class="nav-search">
+          <input type="text" placeholder="Search..." id="myInput" name="myInput"/>
+          <button type="button" onclick="getInputValue()" aria-label="Search">
+            <svg width="24" height="24" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <path d="m16 16 5 5"/>
+            </svg>
+          </button>
+        <div>
+      </nav>
+      <button type="button" id="color-mode-button" class="color-mode-button" aria-label="toggle-color-mode">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="white" stroke="black" stroke-width="4"/>
+          <path d="M32 8a24 24 0 0 1 0 48z" fill="black"/>
+        </svg>
+        <span id="color-mode-label">Dark Mode</span>
+      </button>
+    </header>  
+    
+    <main class="page">
+      <h1> What is iOS?</h1>
+      <section>
+      <h2>Overview and Market Impact</h2>
+      <div>
+      <img src="images/iphoneos1.jpg" 
+           srcset="images/iphoneos1.jpg 1x,
+                   images/iphoneos11.jpg 2x"
+           alt="iOS logo" 
+           width="400" height="300">
+      <article>
+        <p>iOS is Apple’s proprietary mobile operating system created exclusively for its smartphone hardware, the iPhone. Today, the platform powers the devices of 1.56 billion active users worldwide. It was firstly release in June 29, 2007, as the iPhone OS 1, it was later officially renamed to iOS in 2010. It revolutionzed mobile software with its multi-touch interface, smooth animations, and built-in mobile safar browser.</p>
+      </article>
+      </div>
+      </section>
+      <section>
+      <h2>Architecture & System Layers</h2>
+       <div>
+      <img src="images/darwin.jpg" 
+           srcset="images/darwin.jpg 1x,
+                   images/darwin1.jpg 2x"
+           alt="iOS logo" 
+           width="400" height="250">
+      <article>
+        <p>Structurally, iOS is built on <a href="https://www.operating-system.org/betriebssystem/_english/bs-darwin.htm">Darwin</a>, which is a Unix like operating system foundation, utilizing a hybrid <a href="https://en.wikipedia.org/wiki/XNU">XNU Kernel</a>. It organizes its system capabilities into four distinct architectural layers: core os, Core services, Media, and Cocoa Touch.</p>
+      </article>
+      </div>
+      </section>
+      <section>
+      <h2>Ecosystem & Application Development</h2>
+       <div>
+      <img src="images/appleecosystem.jpg" 
+           srcset="images/appleecosystem.jpg 1x,
+                   images/appleecosystem1.jpg 2x"
+           alt="iOS logo" 
+           width="400" height="160">
+      <article>
+        <p>To ensure device security and optimal performance, Apple created iOS to be a closed-ecosystem model where hardware and software are tightly integrated. Only devices within the Apple ecosystem are capable of communicating with one another. Which is what Apple is often praised for. When it comes to applications, developers create using Apple’s official <a href="https://en.wikipedia.org/wiki/Integrated_development_environment">Integrated Development Environment (IDE)</a>, <a href="https://en.wikipedia.org/wiki/Xcode">Xcode</a>, along with modern programming languages such as <a href="https://en.wikipedia.org/wiki/Swift_(programming_language)">Swift</a> or <a href="https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html">Objective-C</a>. Distributed globally throught the Apple App Store, iOS applications strictly adhere to <a href="https://developer.apple.com/design/human-interface-guidelines/">human interface guidelines</a>, making the platform a primary focus for commercial software developers worldwide.</p>
+      </article>
+      </div>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Ethan Matthew Basco Yap</p>
+    </footer>
+  <script src="script.js"></script>
+  </body>
+</html>

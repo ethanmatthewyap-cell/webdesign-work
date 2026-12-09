@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>What is HarmonyOS?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="website-layoutstyle.css">
+  </head>
+  <body>
+    <header>
+      <nav class="site-nav">
+        <div class="nav-header">
+          <button type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+              <svg width="28" height="28" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18"/>
+              </svg>
+          </button>
+          <p class="item" >MobileOS News</p>
+        </div>
+        <div class="nav-links" id="nav-links">  
+          <a class="item" href="index.html" aria-label="Home">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5v10a.5.5 0 0 1-.5.5h-6v-7h-5v7h-6a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            </svg>
+          </a>
+          <a class="item" href="page1.html">iOS</a>
+          <a class="item" href="page2.html">Android</a>
+          <a class="item" href="page3.html">HarmonyOS</a>
+        </div>
+        <div class="nav-search">
+          <input type="text" placeholder="Search..." id="myInput" name="myInput"/>
+          <button type="button" onclick="getInputValue()" aria-label="Search">
+            <svg width="24" height="24" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <path d="m16 16 5 5"/>
+            </svg>
+          </button>
+        <div>
+      </nav>
+      <button type="button" id="color-mode-button" class="color-mode-button" aria-label="toggle-color-mode">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="white" stroke="black" stroke-width="4"/>
+          <path d="M32 8a24 24 0 0 1 0 48z" fill="black"/>
+        </svg>
+        <span id="color-mode-label">Dark Mode</span>
+      </button>
+    </header>  
+
+    <main class="page">
+      <h1>What is HarmonyOS?</h1>
+      <section>
+      <h2>Background and Origin</h2>
+      <div>
+      <img src="images/googleban.jpg" 
+           srcset="images/googleban.jpg 1x,
+                   images/googleban1.jpg 2x"
+           alt="HarmonyOS logo" 
+           width="400" height="267">
+      <article>
+        <p>HarmonyOS is a newcomer in the mobileOS race. Developed by Huawei, it was created in response to the following U.S. government trade restrictions on May 19, 2019 that barred Huawei from utilizing <a href="https://www.android.com/gms/">Google Mobile Services (GMS)</a>. While earlier iterations of HarmonyOS relied on an <a href="https://source.android.com">Android Open-Source Project (AOSP)</a> foundation capped at Android 12, Huawei officially released HarmonyOS NEXT on October 22, 2024.</p>
+      </article>
+      </div>
+      </section>
+
+      <section>
+      <h2>Microkernel Architecture & Layers</h2>
+      <div>
+      <img src="images/huaweikernel.jpg" 
+           srcset="images/huaweikernel.jpg 1x,
+                   images/huaweikernel1.jpg 2x"
+           alt="HarmonyOS logo" 
+           width="400" height="346">
+      <article>
+        <p>Operating independently from Android, HarmonyOS NEXT is engineered completely from the ground up using a proprietary microkernel architecture, designed to manage core system tasks, dynamic memory, and low-latency inter-process communications across multi-device networks. HarmonyOS organizes its software capabilities into four distinct architectural layers: the Kernel Layer, the System Services Layer, the Application Framework Layer powered by <a href="https://developer.huawei.com/consumer/en/arkts/">ArkTS</a> and <a href="https://developer.huawei.com/consumer/en/arkui/">ArkUI</a>, and the Application Layer.</p>
+      </article>
+      </div>
+      </section>
+
+      <section>
+      <h2>Multi-Device Distributed Ecosystem</h2>
+      <div>
+      <img src="images/harmonyosecosystem.jpg" 
+           srcset="images/harmonyosecosystem.jpg 1x,
+                   images/harmonyosecosystem1.jpg 2x"
+           alt="HarmonyOS logo" 
+           width="400" height="225">
+      <article>
+        <p>Unlike Android and iOS, HarmonyOS’s distributed microkernel architecture allows a single application codebase to dynamically adapt its interface and share resources seamlessly across Huawei devices from smartphones, smartwatches, tablets, PCs and laptops, smart home appliances and smart mobility.</p>
+      </article>
+      </div>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Ethan Matthew Basco Yap</p>
+    </footer>
+  <script src="script.js"></script>
+  </body>
+</html>

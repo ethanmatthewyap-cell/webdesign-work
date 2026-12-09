@@ -1,0 +1,484 @@
+@font-face {
+    font-family: 'Ndot57';
+    src: url("fonts/Ndot57-Regular.otf") format('opentype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HarmonyOS-Sans';
+    src: url("fonts/HarmonyOS_SansTC_Regular.ttf") format('truetype');
+    font-display: swap;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+body {
+    margin: 2em;
+    padding: 0;
+    padding-left: 1em;
+    padding-right: 1em;
+    background-color: #f0f0f0;
+}
+
+body.dark-mode {
+    background-color: #222;
+    color: #f5f5f5;
+}
+
+body.dark-mode .site-nav .item {
+    color: #222;
+}
+
+body.dark-mode .site-nav::before {
+    background-color: #ffffff;
+}
+
+body.dark-mode .sidebar section {
+    background-color: #444;
+}
+
+body.dark-mode .caption > h2 > a,
+body.dark-mode .caption > h2 > a:visited,
+body.dark-mode .caption > h2 > a:hover,
+body.dark-mode .caption > h2 > a:active,
+body.dark-mode .sidebar .popular a,
+body.dark-mode .sidebar .popular a:visited,
+body.dark-mode .sidebar .popular a:hover,
+body.dark-mode .sidebar .popular a:active,
+body.dark-mode .sidebar .discussions a,
+body.dark-mode .sidebar .discussions a:visited,
+body.dark-mode .sidebar .discussions a:hover,
+body.dark-mode .sidebar .discussions a:active {
+    color: #f5f5f5;
+}
+
+h2 {
+    font-size: 2em;
+    font-weight: bold;
+    padding-left: 0;
+}
+
+main, footer{
+    font-family: 'HarmonyOS-Sans', sans-serif;
+    padding: 1em;
+    padding-left: 4em;
+    padding-right: 4em;
+    text-align: left;
+}
+
+.site-nav {
+    display: grid;
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 1em 2em;
+    font-family: 'Ndot57', sans-serif;
+}
+
+.site-nav::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: -3em;
+    right: -3em;
+    background-color: #000000;
+}
+
+.nav-header, .nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1em;
+}
+
+.nav-search {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-self: end;
+    width: 10em;
+}
+
+.nav-header button {
+    display: none;
+}
+
+.nav-search input,
+.nav-search button {
+    height: 32px;
+    box-sizing: border-box;
+}
+
+.item {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.2em;  
+    font-weight: bold;
+}
+
+.color-mode-button {
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border: black 2px solid;
+    border-radius: 1em;
+    max-width: 40em;
+    cursor: pointer;
+    padding: 0.5em;
+    margin-top: 0.5em;
+    
+}
+
+.color-mode-button svg {
+    width: 2em;
+    height: 2em;
+    margin-right: 0.5em;
+}
+
+.color-mode-button:hover {
+    background-color: #ddd;
+
+}
+
+#container {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    grid-template-areas: "slideshow slideshow" "featured featured" "news sidebar";
+    gap: 0.3em; 
+    padding: 2em;
+    
+}
+
+.slideshow {
+    grid-area: slideshow;
+}
+
+#slideshow {
+    display: flex;
+    justify-content: center;
+}
+
+#slideshow img {
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 1em;
+}
+
+.featured {
+    grid-area: featured;
+}
+.news-content {
+    grid-area: news;
+}
+.sidebar {
+    grid-area: sidebar;
+}
+
+.featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: 2em;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+.featured > .caption {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: 2em;
+    margin-bottom: 2em;
+}
+
+.featured img,
+.news-card img {
+    width: 100%;
+    height: auto;
+}
+
+.caption {
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 2em;
+}
+
+
+.caption > h2 > a {
+    text-decoration: none;
+    color: #000;
+}
+
+.caption > h2 > a:hover {
+    text-decoration: underline;
+}
+
+.caption > h2 > a:active {
+    color: rgb(66, 66, 88);
+}
+
+a:active{
+
+    color: rgb(66, 66, 88);
+
+}
+
+.sidebar section {
+    background-color: #ddd;
+    padding: 1.5em;
+}
+
+.sidebar section {
+    min-height: 12em;
+    margin-bottom: 1em;
+}
+
+.sidebar li {
+    border-bottom: 1px solid #000000;
+    padding-bottom: 1em;
+    margin-bottom: 1em;
+}
+
+.sidebar li > a {
+    padding-left: 0.5em;
+}
+
+.sidebar ol > li::marker {
+    list-style-type: numbers;
+    content: counter(list-item);
+    color: #000;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.sidebar ol, .sidebar ul {
+    padding-left: 0.5em;
+    list-style-position: inside;
+}
+
+.sidebar > .popular > ol > li > a {
+    text-decoration: none;
+    color: #000;
+}
+
+.sidebar > .popular > ol > li > a:hover {
+    text-decoration: underline;
+}
+
+.sidebar > .popular > ol > li > a:active {
+    color: rgb(66, 66, 88);
+}
+
+.sidebar > .discussions > ul > li > a {
+    text-decoration: none;
+    color: #000;
+}
+
+.sidebar > .discussions > ul > li > a:hover {
+    text-decoration: underline;
+}
+
+.sidebar > .discussions > ul > li > a:active {
+    color: rgb(66, 66, 88);
+}
+
+
+
+main > section > div {
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.3em;
+}
+
+article {
+    padding: 2em;
+    padding-bottom: 0;
+
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    body.dark-mode {
+        background-color: #222;
+        color: #f5f5f5;
+    }
+
+    body.dark-mode .site-nav {
+        color: #222;
+    }
+
+    body.dark-mode .site-nav::before {
+        background-color: #ffffff;
+    }
+
+    
+    body.dark-mode .sidebar section {
+        background-color: #444;
+    }
+
+    body.dark-mode .caption > h2 > a,
+    body.dark-mode .caption > h2 > a:visited,
+    body.dark-mode .caption > h2 > a:hover,
+    body.dark-mode .caption > h2 > a:active,
+    body.dark-mode .sidebar .popular a,
+    body.dark-mode .sidebar .popular a:visited,
+    body.dark-mode .sidebar .popular a:hover,
+    body.dark-mode .sidebar .popular a:active,
+    body.dark-mode .sidebar .discussions a,
+    body.dark-mode .sidebar .discussions a:visited,
+    body.dark-mode .sidebar .discussions a:hover,
+    body.dark-mode .sidebar .discussions a:active {
+        color: #f5f5f5;
+    }
+
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    .site-nav {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.75em;
+        padding: 0.75em 1em;
+    }
+
+    .site-nav::before {
+        left: 0;
+        right: 0;
+    }
+
+    .nav-header {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .nav-header button {
+        display: inline-flex;
+        color: #ffffff;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .nav-header .item {
+        margin: 0;
+    }
+
+    .nav-links,
+    .nav-search {
+        display: none;
+    }
+
+    .site-nav.is-open .nav-links,
+    .site-nav.is-open .nav-search {
+        display: flex;
+    }
+
+    .site-nav.is-open .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .site-nav.is-open .nav-links .item {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-search {
+        justify-self: stretch;
+        width: 100%;
+    }
+
+    .nav-search input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    h1 {
+        padding: 16px;
+        font-size: 1.7em;
+    }
+
+    #container {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "slideshow"
+            "featured"
+            "news"
+            "sidebar";
+        gap: 1em;
+        padding: 1em;
+        padding-bottom: 0;
+    }
+
+    main,
+    footer {
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
+    .featured,
+    .news-card,
+    main > section > div {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .featured,
+    .news-card {
+        gap: 0.5em;
+        margin: 1em 0;
+    }
+
+    .featured img,
+    .news-card img,
+    main > section > div > img {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .caption {
+        font-size: 1em;
+        margin: 1em 0;
+    }
+
+    article {
+        padding: 1em 0 0;
+    }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Types of Mobile Operating Systems</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="website-layoutstyle.css">
+  </head>
+  <body>
+    <header>
+      <nav class="site-nav">
+        <div class="nav-header">
+          <button type="button" aria-label="Menu">
+              <svg width="28" height="28" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18"/>
+              </svg>
+          </button>
+          <p class="item" >MobileOS News</p>
+        </div>
+        <div class="nav-links">  
+          <a class="item" href="index.html" aria-label="Home">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5v10a.5.5 0 0 1-.5.5h-6v-7h-5v7h-6a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            </svg>
+          </a>
+          <a class="item" href="page1.html">iOS</a>
+          <a class="item" href="page2.html">Android</a>
+          <a class="item" href="page3.html">HarmonyOS</a>
+        </div>
+        <div class="nav-search">
+          <input type="text" placeholder="Search..." id="myInput" name="myInput"/>
+          <button type="button" onclick="getInputValue()" aria-label="Search">
+            <svg width="24" height="24" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <path d="m16 16 5 5"/>
+            </svg>
+          </button>
+        <div>
+      </nav>
+      <button type="button" id="color-mode-button" class="color-mode-button" aria-label="toggle-color-mode">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="white" stroke="black" stroke-width="4"/>
+          <path d="M32 8a24 24 0 0 1 0 48z" fill="black"/>
+        </svg>
+        <span id="color-mode-label">Dark Mode</span>
+      </button>
+    </header>
+    
+    <main id="container">
+      <section class="slideshow">
+        <div id="slideshow">
+          
+        </div>
+        <button type="button" id="prev" aria-label="Previous Slide">&#10094;</button>
+        <button id="next" aria-label="Next Slide">&#10095;</button>
+      </section>
+      <section id="iOS" class="featured">
+        <a href="page1.html">
+        <img src="images/iOSlogo.jpg" 
+        srcset="images/iOSlogo.jpg 1x,
+                images/iOSlogo1.jpg 2x"
+        alt="iOS logo" 
+        width="400" height="326">
+        </a>
+        <div class="caption">
+          <h2><a href="page1.html">What is iOS?</a></h2>
+          <p>iOS is Apple’s proprietary mobile operating system created exclusively for its smartphone hardware, the iPhone. Today, the platform powers the devices of 1.56 billion active users worldwide. It was firstly release in June 29, 2007,....</p>
+        </div>
+      </section>
+
+    
+    <div class="news-content">
+        <h2>Latest News</h2>
+      <section id="Android" class="news-card">
+        <a href="page2.html">
+        <img src="images/Androidlogo.jpg" 
+        srcset="images/Androidlogo.jpg 1x,
+                images/Androidlogo1.jpg 2x"
+        alt="Android logo" 
+        width="400" height="267">
+        </a>
+        <div class="caption">
+          <h2><a href="page2.html">What is Android?</a></h2>
+          <p>Android is the world’s most widely used mobile operating system, powering 3.9 billion devices. Originally it was developed by Google following the formation of the Open Handset Alliance (OHA) on November 5, 2007,....</p>
+        </div>
+      </section>
+
+      <section id="HarmonyOS" class="news-card">
+        <a href="page3.html">
+        <img src="images/harmonyoslogo.jpg" 
+        srcset="images/harmonyoslogo.jpg 1x,
+                images/harmonyoslogo1.jpg 2x"
+        alt="HarmonyOS logo" 
+        width="400" height="224">
+        </a>
+        <div class="caption">
+          <h2><a href="page3.html">What is HarmonyOS?</a></h2>
+          <p>HarmonyOS is a newcomer in the mobileOS race. Developed by Huawei, it was created in response to the following U.S. government trade restrictions on May 19, 2019 that barred Huawei....</p>
+        </div>
+      </section>
+    </div>
+
+      <aside class="sidebar">
+        <section class="popular">
+        <h2>Popular this Week</h2>
+        <ol>
+          <li><a href="page1.html">The Evolution of Mobile Operating Systems</a></li>
+          <li><a href="page2.html">Comparing iOS and Android</a></li>
+          <li><a href="page3.html">Introducing HarmonyOS</a></li>
+        </ol>
+      </section>
+
+      <section class="discussions">
+        <h2>Discussions</h2>
+        <ul>
+          <li><a href="https://www.apple.com/ios/">Apple iOS Official Website</a></li>
+          <li><a href="https://www.android.com/">Android Official Website</a></li>
+          <li><a href="https://www.huawei.com/en/harmonyos">HarmonyOS Official Website</a></li>
+        </ul>
+      </section>
+      </aside>
+    
+    </main>
+    
+    <footer>
+      <p>© 2026 Ethan Matthew Basco Yap</p>
+    </footer>
+  <script src="script.js"></script>
+  </body>
+</html>

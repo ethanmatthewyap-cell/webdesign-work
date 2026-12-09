@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>What is Android?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="website-layoutstyle.css">
+  </head>
+  <body>
+    <header>
+      <nav class="site-nav">
+        <div class="nav-header">
+          <button type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+              <svg width="28" height="28" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18"/>
+              </svg>
+          </button>
+          <p class="item" >MobileOS News</p>
+        </div>
+        <div class="nav-links" id="nav-links">  
+          <a class="item" href="index.html" aria-label="Home">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5v10a.5.5 0 0 1-.5.5h-6v-7h-5v7h-6a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            </svg>
+          </a>
+          <a class="item" href="page1.html">iOS</a>
+          <a class="item" href="page2.html">Android</a>
+          <a class="item" href="page3.html">HarmonyOS</a>
+        </div>
+        <div class="nav-search">
+          <input type="text" placeholder="Search..." id="myInput" name="myInput"/>
+          <button type="button" onclick="getInputValue()" aria-label="Search">
+            <svg width="24" height="24" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <path d="m16 16 5 5"/>
+            </svg>
+          </button>
+        <div>
+      </nav>
+      <button type="button" id="color-mode-button" class="color-mode-button" aria-label="toggle-color-mode">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="white" stroke="black" stroke-width="4"/>
+          <path d="M32 8a24 24 0 0 1 0 48z" fill="black"/>
+        </svg>
+        <span id="color-mode-label">Dark Mode</span>
+      </button>
+    </header>  
+
+    <main class="page">
+      <h1>What is Android?</h1>
+      <section>
+      <h2>Overview and Market Dominance</h2>
+      <div>
+      <img src="images/androidbrands.jpg" 
+           srcset="images/androidbrands.jpg 1x,
+                   images/androidbrands1.jpg 2x"
+           alt="Android logo" 
+           width="400" height="145">
+      <article>
+        <p>Android is the world’s most widely used mobile operating system, powering 3.9 billion devices. Originally it was developed by Google following the formation of the <a href="https://en.wikipedia.org/wiki/Open_Handset_Alliance">Open Handset Alliance (OHA)</a> on November 5, 2007, and was commercially released on September 23, 2008. Today, Android is utilized by numerous global smartphone companies, with the likes of <a href="https://www.samsung.com/us/">Samsung</a> and <a href="https://www.mi.com/global/">Xiaomi</a> leading the market.</p>
+      </article>
+      </div>
+      </section>
+      <section>
+       <h2>Kernel & Architectural Layers</h2>
+      <div>
+      <img src="images/androidkernel.jpg" 
+           srcset="images/androidkernel.jpg 1x,
+                   images/androidkernel1.jpg 2x"
+           alt="Android logo" 
+           width="400" height="591">
+      <article>
+        <p>Structurally, Android is built on a Linux which is an open source, Unix-like operating system foundation. Utilizes a modified Linux Kernel to manage core system drivers, device memory, and low-level hardware communication. Android organizes its software capabilities into five distinct architectural layers: the <a href="https://en.wikipedia.org/wiki/Linux_kernel">Linux Kernel</a>, The <a href="https://source.android.com/docs/core/architecture/hal">Hardware Abstraction Layer (HAL)</a>, Native C/C++ Libraries and Android Runtime (ART), the Java API Framework, and System Applications. Unlike iOS, because Android’s multi-layered architecture is open source, device manufacturers can customize user interfaces while providing developers with full framework access to build diverse applications.</p>
+      </article>
+      </div>
+      </section>
+      <section>
+       <h2>Open-Source Flexibility</h2>
+      <div>
+      <img src="images/androidskins.jpg" 
+           srcset="images/androidskins.jpg 1x,
+                   images/androidskins1.jpg 2x"
+           alt="Android logo" 
+           width="400" height="400">
+      <article>
+        <p>Unlike iOS, because Android’s multi-layered architecture is open source, device manufacturers can customize user interfaces while providing developers with full framework access to build diverse applications.</p>
+      </article>
+      </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Ethan Matthew Basco Yap</p>
+    </footer>
+  <script src="script.js"></script>
+  </body>
+</html>
