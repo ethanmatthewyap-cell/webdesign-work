@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(174, 137, 26);
+}
+
+.circle {
+    cursor: pointer;
+}
+
+.circle circle {
+    fill: rgb(255, 255, 255);
+    stroke: rgb(0, 0, 0);
+    stroke-width: 4;
+}
+
+.circle:hover circle {
+    fill: rgb(0, 255, 0);
+}
+
+.circle:active circle {
+    fill: rgb(255, 0, 0);
+}
+
+.rectangle {
+    fill: black;
+}
+
+.Y {
+    fill: none;
+    stroke: black;
+    stroke-width: 20;
+}
+
+.Y:hover {
+    stroke: rgb(11, 23, 240);
+}
+
+.Y:active {
+    stroke: rgb(255, 0, 217);
+}
+
+.initials {
+    text-anchor: middle;
+    font-size: 12px;
+    font-family: sans-serif;
+    fill: rgb(255, 255, 255);
+}

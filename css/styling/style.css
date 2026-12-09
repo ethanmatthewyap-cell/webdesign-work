@@ -1,0 +1,288 @@
+@font-face {
+    font-family: 'Ndot57';
+    src: url("../fonts/Ndot57-Regular.otf") format('opentype');
+}
+
+@font-face {
+    font-family: 'HarmonyOS-Sans';
+    src: url("../fonts/HarmonyOS_SansTC_Regular.ttf") format('truetype');
+}
+
+html {
+    box-sizing: border-box;
+}
+
+#image1 {
+    background-image: url('../../images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-top: 0;
+    margin-left: 3em;
+    margin-right: 4em;
+}
+
+body {
+    background-color: rgb(200, 198, 192);
+    margin-left: 4em;
+    margin-right: 4em;
+}
+
+.logo {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+#huawei {
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    padding-bottom: 30px;
+    margin-top: 20px;
+    width: fit-content;
+    border: 3px outset rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(255, 248, 231);
+    animation: vegas-pulse 1.2s ease-in-out infinite;
+}
+
+#image{
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    padding-bottom: 30px;
+    margin: 20px auto 0;
+    margin-bottom: 40px;
+    width: fit-content;
+    border: 3px outset rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(255, 248, 231);
+    animation: vegas-pulse 1.2s ease-in-out infinite;
+}
+
+
+h1 {
+    text-align: center;
+    box-sizing: border-box;
+    font-family: 'Ndot57', sans-serif;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    padding-bottom: 30px;
+    margin: 20px auto 0;
+    margin-bottom: 40px;
+    width: fit-content;
+    border: 3px outset rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(255, 248, 231);
+    animation: vegas-pulse 1.2s ease-in-out infinite;
+}
+
+#huawei {
+    width: fit-content;
+    margin: 20px auto 0;
+}
+
+.huawei-page header img {
+    display: block;
+    margin: 20px auto 0;
+    padding: 4em;
+}
+
+@keyframes vegas-pulse {
+  0%,
+  100% {
+    box-shadow: 4px 4px 0 #f5f4f3, 0 0 5px #f5f4f3;
+    transform: scale(1);
+  }
+
+  50% {
+    box-shadow: 4px 4px 0 #f5f4f3, 0 0 22px #f5f4f3;
+    transform: scale(1.06);
+  }
+}
+
+h2 {
+    font-weight: bold; 
+    font-family: 'Ndot57', sans-serif;
+    font-size: 45px;
+
+
+}
+
+p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.menu >ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.menu > ul > li {
+    margin: 20px;
+    font-size: 25px;
+    padding-left: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.menu > ul > li > a {
+    text-decoration: none;
+    display: block;
+    padding: 12px 10px;
+}
+
+a:link{
+    color: #000000; 
+    transition: font-size 0.3s ease;
+}
+
+.menu > ul > li > a:hover {
+    color: white;
+    font-size: 1.5rem;
+    background-color: blue;
+    padding: 12px 10px;
+}
+
+a:hover{
+
+    color: blue;
+    font-size: 1.5rem;
+
+}
+
+a:active{
+
+    color: rgb(66, 66, 88);
+
+}
+
+a:visited{
+
+    color: #ff00ff;
+   
+}
+
+main {
+    font-family: 'HarmonyOS-Sans', sans-serif;
+    text-align: left;
+    padding: 30px;
+    padding-right: 50px;
+    padding-left: 50px;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border: 3px outset rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(255, 248, 231);
+}
+
+.menu {
+    font-family: 'HarmonyOS-Sans', sans-serif;
+    text-align: center;
+    padding: 30px;
+    padding-right: 50px;
+    padding-left: 50px;
+    width: 100%;
+    height: auto;
+}
+
+#dynamicText {
+    box-sizing: border-box;
+    font-size: 20px; 
+    font-family: 'HarmonyOS-Sans', sans-serif;
+    text-align: center;
+    padding: 30px;
+    padding-right: 50px;
+    padding-left: 50px;
+    width: 100%;
+    height: auto;
+}
+
+#image2 {
+    border: none;
+    background-color: transparent;
+}
+
+#image2photo {
+    max-width: 100%;
+    height: auto;
+    position: fixed;
+    left: 25.3vw;
+    top: 30vh;
+    width: clamp(220px, 30vw, 400px);
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+}   
+
+.float-photo {
+    float: left;
+    width: 300px;
+    max-width: 100%;
+    height: 300px;
+    margin: 0 20px 10px 0;
+}
+
+.clear {
+    clear: both;
+}
+
+.center-photo {
+    display: block;
+    margin: 0 auto 70px;
+    width: 500px;
+    max-width: 100%;
+    height: 300px;
+}
+
+.hometown-photo {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+footer li {
+    font-family: 'Ndot57', sans-serif;
+    font-size: 30px;
+    padding-left: 30px;
+    padding-right: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}   
+
+.logo > circle#circle {
+    cursor: pointer;
+    fill: rgb(255, 255, 255);
+    stroke: rgb(0, 0, 0);
+    stroke-width: 4;
+}
+
+.logo > .rectangle {
+    fill: black;
+}
+
+.logo > .Y {
+    fill: none;
+    stroke: black;
+    stroke-width: 20;
+}
+
+.logo > .initials {
+    text-anchor: middle;
+    font-size: 12px;
+    font-family: sans-serif;
+    fill: white;
+}
