@@ -1,0 +1,170 @@
+@font-face {
+    font-family: 'Ndot57';
+    src: url("fonts/Ndot57-Regular.otf") format('opentype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HarmonyOS-Sans';
+    src: url("fonts/HarmonyOS_SansTC_Regular.ttf") format('truetype');
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    padding-left: 1em;
+    padding-right: 1em;
+    background-color: #f0f0f0;
+}
+
+nav {
+    font-family: 'Ndot57', sans-serif;
+    padding: 20px;
+    text-align: left;
+}  
+
+h2 {
+    font-size: 2em;
+    font-weight: bold;
+    padding-left: 0;
+}
+
+main, footer{
+    font-family: 'HarmonyOS-Sans', sans-serif;
+    padding: 1em;
+    padding-left: 4em;
+    padding-right: 4em;
+    text-align: left;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    border: 1px solid #030000;
+    padding: 2em;
+}
+
+.item {
+    text-decoration: none;
+    color: #000;
+    font-size: 1.2em;  
+    font-weight: bold;
+}
+
+#container {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    gap: 0.3em; 
+    padding: 2em;
+}
+
+.featured,
+.news-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: 2em;
+    margin-bottom: 2em;
+}
+
+.featured img,
+.news-card img {
+    width: 100%;
+    height: auto;
+}
+
+.caption {
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 2em;
+}
+
+.sidebar section {
+    background-color: #ddd;
+    padding: 1.5em;
+}
+
+.sidebar section {
+    min-height: 12em;
+    margin-bottom: 1em;
+}
+
+
+
+main > section > div {
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.3em;
+}
+
+article {
+    padding: 2em;
+    padding-bottom: 0;
+
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+
+    #container,
+    .featured,
+    .news-card, main > section > div {
+    grid-template-columns: minmax(0, 1fr);
+    }
+
+    #container {
+        padding: 1em;
+    }
+
+    h1 {
+        padding: 16px;
+        font-size: 1.7em;
+    }
+
+    nav {
+        flex-wrap: nowrap;
+        gap: 0.5em;
+        padding: 1em;
+    }
+
+    nav > .item {
+        flex: 1 1 0;
+        min-width: 0;
+        font-size: clamp(0.8rem, 2vw, 1.2rem);
+        text-align: center;
+        white-space: nowrap;
+    }
+
+    main,
+    #container {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1em;
+    }
+
+    main,
+    footer {
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
+    article {
+        padding: 1em 0 0;
+    }
+
+    img {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
